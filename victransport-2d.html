@@ -1,6 +1,707 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Abiram Karimpuzha’s incident call and hint-system contributions to VicTransport 2D."><title>VicTransport 2D | Abiram Karimpuzha</title><style>
-:root{color-scheme:dark;--bg:#0d1016;--card:#151a23;--text:#eef1f7;--muted:#a3adbf;--line:#2a3140;--accent:#b4f580}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--accent);outline-offset:6px}.wrap{max-width:1120px;margin:auto;padding:0 28px}header{border-bottom:1px solid var(--line);background:#0d1016f5;position:sticky;top:0;z-index:5}nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{font-weight:800;letter-spacing:-1px;font-size:24px}.logo span{color:var(--accent)}.navlinks{display:flex;gap:28px;font-size:14px;color:var(--muted)}.navlinks a:hover{color:var(--accent)}.hero{padding:105px 0 90px;position:relative}.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:700;color:var(--accent)}h1{font-size:clamp(44px,7vw,84px);line-height:1.08;letter-spacing:-4px;margin:22px 0 26px;max-width:900px}h1 span{color:var(--muted)}.intro{max-width:670px;color:var(--muted);font-size:19px}.buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}.button{border:1px solid var(--line);border-radius:8px;padding:12px 22px;font-size:14px;font-weight:650;display:inline-block}.primary{background:var(--accent);color:#15220b;border-color:var(--accent)}.button:hover{transform:translateY(-2px);border-color:var(--accent)}.meta{color:var(--muted);font-size:13px;margin-top:36px}.meta span{color:var(--accent);padding:0 10px}section{padding:68px 0;border-top:1px solid var(--line)}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:32px}h2{font-size:34px;line-height:1.2;letter-spacing:-1px;margin:10px 0}p{margin:12px 0}.sectionhead p{color:var(--muted);max-width:370px;font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}.art{height:165px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at center,#27364a 0%,#151a23 75%);font:700 43px/1 monospace;color:#b4f580;letter-spacing:-3px}.art.blue{color:#91c8fa;background:radial-gradient(ellipse at center,#1c3543,#151a23 75%)}.art.purple{color:#c5afff;background:radial-gradient(ellipse at center,#332b48,#151a23 75%)}.body{padding:25px;display:flex;flex-direction:column;flex:1}.type{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}h3{font-size:22px;letter-spacing:-.6px;line-height:1.3;margin:12px 0}.body p,.body li{font-size:14px;color:var(--muted)}ul{padding-left:18px;margin:10px 0 22px}li{margin-bottom:8px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tag{font-size:11px;background:#222a36;padding:4px 10px;border-radius:5px;color:#c8d1e0}.projectlink{margin-top:22px;color:var(--accent);font-size:13px}.about{display:grid;grid-template-columns:1fr 1.3fr;gap:70px}.about p{color:var(--muted)}.skills{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.skills span{border:1px solid var(--line);border-radius:6px;padding:8px 14px;font-size:14px}.contact{border:1px solid var(--line);background:var(--card);border-radius:16px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:25px}.contact p{color:var(--muted)}footer{padding:30px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px}.skip{position:absolute;top:-80px;background:var(--accent);color:#000;padding:12px;z-index:9}.skip:focus{top:0}@media(max-width:850px){.grid{grid-template-columns:1fr}.art{height:130px}.about{grid-template-columns:1fr;gap:20px}.hero{padding:65px 0}.sectionhead,.contact{align-items:start;flex-direction:column}.navlinks{gap:16px}h1{letter-spacing:-2px}section{padding:48px 0}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button:hover{transform:none}}
-.detail{max-width:900px}.detail h1{font-size:clamp(42px,6vw,72px)}.detail p{color:var(--muted)}.detail h3{margin-top:32px}.repos{display:grid;gap:16px;margin-top:28px}.repos a{display:block;border:1px solid var(--line);border-radius:12px;padding:24px;background:var(--card)}.repos a:hover{border-color:var(--accent)}.repos p{font-size:14px}</style></head><body><a class="skip" href="#main">Skip to content</a><header><nav class="wrap" aria-label="Main navigation"><a class="logo" href="index.html">AK<span>.</span></a><div class="navlinks"><a href="index.html#projects">All projects</a><a href="#contributions">My work</a><a href="#evidence">Code evidence</a></div></nav></header><main class="wrap detail" id="main"><div class="hero"><div class="eyebrow">Game development / 2D / Team project</div><h1>Finding emergencies.<br><span>One clue at a time.</span></h1><p class="intro">My contribution to VicTransport’s 2D version focused on incident calls and follow-up hints that help players locate emergencies through landmarks, directions and environmental clues.</p><div class="skills"><span>Unity</span><span>C#</span><span>Incident calls</span><span>Hint systems</span></div><div class="buttons"><a class="button primary" href="https://github.com/angle6460/COS30031-Vic-Transport">View team repository ↗</a><a class="button" href="#contributions">Explore my contributions ↓</a></div></div>
-<section><div class="eyebrow">01 / Overview</div><h2>Turning location information into player guidance.</h2><p>VicTransport was a university team game project. My work on the 2D version used incident information and nearby landmarks to generate emergency calls, then supplied additional clues through the call and hint cycle.</p><p>The aim was to give players information they could interpret while searching for an incident. My contribution covered the call-generation and hint logic described below; the complete game was developed by the team.</p></section>
-<section id="contributions"><div class="eyebrow">02 / My contributions</div><h2>Calls, timing and follow-up clues.</h2><h3>Landmark-based incident calls</h3><p>Implemented incident call generation using nearby landmarks and scenario information. These calls provided clues about where the emergency was located.</p><h3>Call and hint cycles</h3><p>Updated the CallFlow and IncidentCalls files to support cycling calls and hints, varied wording and level-based delays of 20, 40 and 60 seconds.</p><h3>Environmental information</h3><p>Added clues describing nearby flooding, gravel and mud, giving players additional information about the area around the emergency.</p><h3>Guidance for different levels</h3><p>Added a Level 1 follow-up clue mentioning flooding when it was near the incident. For Level 3, added directions describing the incident’s position relative to a nearby landmark. The contribution report notes that the Level 2 scenario had not yet been created at the time of that update.</p></section>
-<section id="evidence"><div class="eyebrow">03 / Contribution evidence</div><h2>Recorded in the project history.</h2><p>The following changes are identified in my individual contribution report. They link to the team repository’s development history.</p><div class="repos"><a href="https://github.com/angle6460/COS30031-Vic-Transport/pull/6"><strong>Incident call generation · Pull request #6 ↗</strong><p>Landmark and scenario-based calls. Referenced merge: 95f0a6c.</p></a><a href="https://github.com/angle6460/COS30031-Vic-Transport/commit/7ab36f6"><strong>Call cycles, timing and direction warnings ↗</strong><p>Varied wording, level-based delays and environmental clues.</p></a><a href="https://github.com/angle6460/COS30031-Vic-Transport/pull/7"><strong>Level-specific follow-up clues · Pull request #7 ↗</strong><p>Level 1 flooding information and Level 3 landmark-relative directions. Referenced merge: 0d52b9b.</p></a></div></section><section><a class="button" href="index.html#projects">← Back to all projects</a></section></main><footer class="wrap"><div class="foot"><span>Abiram Karimpuzha · VicTransport 2D</span><a href="mailto:abiramk355@gmail.com">Get in touch ↗</a></div></footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Victoria Emergency Response: a 2D team game using Vicmap information. Explore Abiram Karimpuzha’s incident-call and hint-system contributions."
+  >
+  <title>Victoria Emergency Response | Abiram Karimpuzha</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d1016;
+      --card: #151a23;
+      --text: #eef1f7;
+      --muted: #a3adbf;
+      --line: #2a3140;
+      --accent: #b4f580;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.7 system-ui, -apple-system, sans-serif;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 5px;
+    }
+
+    .wrap {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 28px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #0d1016f5;
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+      min-height: 78px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    .navlinks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .navlinks a:hover,
+    .textlink {
+      color: var(--accent);
+    }
+
+    .hero {
+      padding: 85px 0 65px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(40px, 6.5vw, 74px);
+      line-height: 1.1;
+      letter-spacing: -3px;
+      margin: 22px 0 26px;
+    }
+
+    h1 span {
+      color: var(--muted);
+    }
+
+    h2 {
+      font-size: clamp(26px, 4vw, 34px);
+      line-height: 1.25;
+      letter-spacing: -1px;
+      margin: 12px 0 22px;
+    }
+
+    h3 {
+      font-size: 21px;
+      line-height: 1.35;
+      margin: 0 0 12px;
+    }
+
+    p {
+      margin: 12px 0;
+      color: var(--muted);
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .intro {
+      max-width: 800px;
+      font-size: 19px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 650;
+    }
+
+    .button:hover {
+      border-color: var(--accent);
+    }
+
+    .primary {
+      background: var(--accent);
+      color: #15220b;
+      border-color: var(--accent);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 25px;
+    }
+
+    .tag {
+      padding: 6px 12px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    section {
+      padding: 55px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    figure {
+      margin: 0 0 55px;
+    }
+
+    .gameplay {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+
+    figcaption {
+      margin-top: 12px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 28px;
+    }
+
+    .two-columns {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .panel {
+      padding: 26px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    .panel p,
+    .panel li {
+      font-size: 15px;
+    }
+
+    .number {
+      display: block;
+      margin-bottom: 14px;
+      color: var(--accent);
+      font-size: 12px;
+      letter-spacing: 2px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .note {
+      padding: 18px 24px;
+      margin-top: 26px;
+      border-left: 3px solid var(--accent);
+      background: var(--card);
+    }
+
+    ul,
+    ol {
+      padding-left: 22px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .evidence {
+      display: grid;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .evidence a {
+      display: block;
+      padding: 23px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+
+    .evidence a:hover {
+      border-color: var(--accent);
+    }
+
+    .evidence p {
+      margin-bottom: 0;
+      font-size: 14px;
+    }
+
+    code {
+      padding: 2px 5px;
+      border-radius: 4px;
+      background: #222a36;
+      color: var(--text);
+      font-size: .9em;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      padding: 30px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .skip {
+      position: absolute;
+      top: -90px;
+      z-index: 20;
+      padding: 12px;
+      background: var(--accent);
+      color: #000;
+    }
+
+    .skip:focus {
+      top: 0;
+    }
+
+    @media (max-width: 750px) {
+      .grid,
+      .two-columns {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 55px 0 45px;
+      }
+
+      h1 {
+        letter-spacing: -2px;
+      }
+
+      nav {
+        padding-top: 15px;
+        padding-bottom: 15px;
+      }
+
+      .navlinks {
+        gap: 12px;
+        font-size: 12px;
+        justify-content: flex-end;
+      }
+
+      section {
+        padding: 42px 0;
+      }
+
+      .foot {
+        flex-direction: column;
+        gap: 8px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="Abiram homepage">
+        Abiram<span>.</span>
+      </a>
+
+      <div class="navlinks">
+        <a href="index.html#projects">All projects</a>
+        <a href="#contributions">My work</a>
+        <a href="#evidence">Evidence</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main">
+    <div class="hero">
+      <div class="eyebrow">Game development / 2D / Team project</div>
+
+      <h1>
+        Victoria Emergency<br>
+        <span>Response.</span>
+      </h1>
+
+      <p class="intro">
+        A top-down emergency-response game set in Boroondara, Melbourne.
+        Players interpret calls, consult real Vicmap places and drive to
+        incidents while deciding which information they can trust.
+      </p>
+
+      <div class="buttons">
+        <a
+          class="button primary"
+          href="https://105930160.itch.io/victoria-emergency-response"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Play the game ↗
+        </a>
+
+        <a
+          class="button"
+          href="https://github.com/angle6460/COS30031-Vic-Transport"
+        >
+          View team repository ↗
+        </a>
+
+        <a class="button" href="#contributions">
+          My contributions ↓
+        </a>
+      </div>
+
+      <div class="tags">
+        <span class="tag">Unity</span>
+        <span class="tag">C#</span>
+        <span class="tag">Vicmap data</span>
+        <span class="tag">Incident calls</span>
+        <span class="tag">Hint systems</span>
+      </div>
+    </div>
+
+    <figure>
+      <img
+        class="gameplay"
+        src="victransport-2d.webp"
+        alt="Victoria Emergency Response gameplay showing an ambulance on the map and a dispatch call referencing Camberwell Police Station."
+      >
+
+      <figcaption>
+        Level 1 gameplay: a dispatch call uses Camberwell Police Station
+        and the central area to help the player locate the incident.
+      </figcaption>
+    </figure>
+
+    <section id="overview">
+      <div class="eyebrow">01 / The game</div>
+      <h2>Finding the emergency is the challenge.</h2>
+
+      <p>
+        A caller describes their location using nearby places. The player
+        checks the map, decides where the incident is most likely to be,
+        and drives there. Follow-up calls provide more information as
+        the mission progresses.
+      </p>
+
+      <p>
+        The game responds to the Department of Transport and Planning’s
+        <strong>Vicmap: The Race Against Time</strong> brief by exploring
+        how accurate spatial information supports decisions during an emergency.
+        Vague callers and outdated maps make those decisions harder.
+      </p>
+
+      <p>
+        Scores depend on time and the number of map cells searched.
+        Searching extra areas costs points, encouraging players to interpret
+        the available clues. Gravel, mud, flooding, oil and ice also affect
+        vehicle movement.
+      </p>
+
+      <div class="grid">
+        <article class="panel">
+          <span class="number">Level 01</span>
+          <h3>Reliable information</h3>
+          <p>
+            Calls and map information are accurate. Players can connect
+            the caller’s description with the places shown on the map.
+          </p>
+        </article>
+
+        <article class="panel">
+          <span class="number">Level 02</span>
+          <h3>Uncertain callers</h3>
+          <p>
+            The map remains accurate, but callers give vague information
+            and a timer adds pressure to the search.
+          </p>
+        </article>
+
+        <article class="panel">
+          <span class="number">Level 03</span>
+          <h3>An unreliable map</h3>
+          <p>
+            Places may be missing, moved or new, and hazards can be
+            misreported. Players must reconsider whether the map matches reality.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contributions">
+      <div class="eyebrow">02 / My contributions</div>
+      <h2>Incident calls and player guidance.</h2>
+
+      <p>
+        My role focused on the emergency-call system and how it gives
+        players useful location information. The project README credits
+        me with incident generation, caller uncertainty, follow-up calls,
+        hint cycling, map-loading integration and direction-warning
+        integration with calls.
+      </p>
+
+      <div class="grid two-columns">
+        <article class="panel">
+          <h3>Incident call generation</h3>
+          <p>
+            Implemented calls using incident positions, nearby landmarks
+            and scenario information. This connected the caller’s
+            description to the game world.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h3>Level-based caller uncertainty</h3>
+          <p>
+            Worked on how caller wording varies with the level,
+            supporting the progression from accurate descriptions
+            towards less certain information.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h3>Follow-up calls and hint cycles</h3>
+          <p>
+            Updated call and hint cycling, varied wording and timing.
+            My contribution report records level-based delays of
+            20, 40 and 60 seconds.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h3>Environmental and directional clues</h3>
+          <p>
+            Added information about nearby flooding, gravel and mud.
+            Recorded changes include a Level 1 flooding follow-up
+            and Level 3 directions relative to a nearby landmark.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h3>Map-loading integration</h3>
+          <p>
+            Integrated calls with FOI map loading so the call system
+            could use the loaded location information.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h3>Direction-warning integration</h3>
+          <p>
+            Integrated direction warnings with calls. The initial
+            direction-warning system is credited to teammate
+            Thai Bao Nguyen.
+          </p>
+        </article>
+      </div>
+
+      <div class="note">
+        <p>
+          <strong>Team context:</strong>
+          the complete game also includes driving, hazards, world and map
+          systems, mission flow and scoring developed by my teammates.
+          My contributions described here focus on calls and guidance.
+        </p>
+      </div>
+    </section>
+
+    <section id="implementation">
+      <div class="eyebrow">03 / Implementation</div>
+      <h2>Connecting the world to the caller.</h2>
+
+      <p>
+        The emergency-call system uses <code>IncidentCalls</code> and
+        <code>CallFlow</code>. As described in the project README,
+        calls are generated from the incident’s position and nearby
+        places, with wording that depends on the level and follow-ups
+        delivered on a timer.
+      </p>
+
+      <p>
+        The wider team system maintains both the real world and the
+        player’s map. Level 3 can make those representations disagree,
+        which gives the calls and map different roles in the player’s
+        reasoning.
+      </p>
+
+      <p>
+        This makes the call system part of the gameplay: each message
+        provides information that can influence where the player searches next.
+      </p>
+    </section>
+
+    <section id="evidence">
+      <div class="eyebrow">04 / Contribution evidence</div>
+      <h2>Changes recorded in the project history.</h2>
+
+      <p>
+        These changes are referenced in my individual contribution report.
+        They link to the team repository.
+      </p>
+
+      <div class="evidence">
+        <a href="https://github.com/angle6460/COS30031-Vic-Transport/pull/6">
+          <strong>Incident call generation — Pull request #6 ↗</strong>
+          <p>
+            Calls based on nearby landmarks and scenario information.
+            Referenced merge commit: <code>95f0a6c</code>.
+          </p>
+        </a>
+
+        <a href="https://github.com/angle6460/COS30031-Vic-Transport/commit/7ab36f6">
+          <strong>Call cycles, level timing and direction warnings ↗</strong>
+          <p>
+            Updated call and hint cycles, varied wording, level-based
+            delays and environmental clues.
+          </p>
+        </a>
+
+        <a href="https://github.com/angle6460/COS30031-Vic-Transport/pull/7">
+          <strong>Level-specific follow-up clues — Pull request #7 ↗</strong>
+          <p>
+            Level 1 flooding information and Level 3 landmark-relative
+            directions. Referenced merge commit: <code>0d52b9b</code>.
+          </p>
+        </a>
+      </div>
+    </section>
+
+    <section id="play">
+      <div class="eyebrow">05 / Try it</div>
+      <h2>Read the call. Check the map. Respond.</h2>
+
+      <ol>
+        <li>Read the dispatch call and note the places it mentions.</li>
+        <li>Use the map to identify the likely incident location.</li>
+        <li>Drive towards it while accounting for road hazards.</li>
+        <li>Use follow-up calls to refine your decision.</li>
+        <li>Reach the incident to see your score.</li>
+      </ol>
+
+      <div class="grid two-columns">
+        <article class="panel">
+          <h3>Driving</h3>
+          <p>
+            <strong>W / S:</strong> accelerate, brake and reverse.<br>
+            <strong>A / D:</strong> steer.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h3>Map and help</h3>
+          <p>
+            <strong>M:</strong> toggle the full map.<br>
+            <strong>Space:</strong> toggle place names.<br>
+            <strong>H:</strong> open or close How to Play.
+          </p>
+        </article>
+      </div>
+
+      <div class="buttons">
+        <a
+          class="button primary"
+          href="https://105930160.itch.io/victoria-emergency-response"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Play in your browser ↗
+        </a>
+      </div>
+
+      <p>
+        Open the game in a desktop browser and select <strong>Run game</strong>.
+      </p>
+    </section>
+
+    <section id="limitations">
+      <div class="eyebrow">06 / Current limitations</div>
+      <h2>Scope of this version.</h2>
+
+      <ul>
+        <li>
+          Each level has one scenario, so replaying it places the incident
+          in the same location.
+        </li>
+        <li>
+          There is no road network restriction; the vehicle can drive anywhere.
+        </li>
+        <li>
+          Level 3 does not yet include fog of war.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="buttons">
+        <a class="button" href="index.html#projects">← All projects</a>
+        <a class="button" href="victransport-3d.html">My 3D game contributions ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="foot">
+      <span>Abiram Karimpuzha · Victoria Emergency Response</span>
+      <a href="mailto:abiramk355@gmail.com">Get in touch ↗</a>
+    </div>
+  </footer>
+</body>
+</html>
