@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Abiram Karimpuzha’s contributions to VicTransport3D, including a video demonstration.">
+  <title>VicTransport3D | Abiram Karimpuzha</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d1016;
+      --card: #151a23;
+      --text: #eef1f7;
+      --muted: #a3adbf;
+      --line: #2a3140;
+      --accent: #b4f580;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.7 system-ui, -apple-system, sans-serif;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+    .wrap { max-width: 1050px; margin: auto; padding: 0 28px; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #0d1016f5;
+      border-bottom: 1px solid var(--line);
+    }
+
+    nav {
+      min-height: 78px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo { font-size: 24px; font-weight: 800; letter-spacing: -1px; }
+    .logo span { color: var(--accent); }
+    .navlinks { display: flex; gap: 20px; font-size: 14px; color: var(--muted); }
+    .navlinks a:hover { color: var(--accent); }
+    .hero { padding: 85px 0 70px; }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 12px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.1;
+      letter-spacing: -3px;
+      margin: 22px 0;
+    }
+
+    h1 span { color: var(--muted); }
+    h2 { font-size: 32px; line-height: 1.25; letter-spacing: -1px; }
+    h3 { font-size: 21px; line-height: 1.3; margin-top: 0; }
+    p { color: var(--muted); }
+    .intro { max-width: 760px; font-size: 19px; }
+    section { border-top: 1px solid var(--line); padding: 55px 0; }
+
+    .buttons { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+
+    .button {
+      display: inline-block;
+      padding: 12px 20px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 650;
+    }
+
+    .button:hover { border-color: var(--accent); }
+    .primary { background: var(--accent); color: #15220b; border-color: var(--accent); }
+
+    .video {
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      margin-top: 28px;
+    }
+
+    .video iframe { width: 100%; height: 100%; border: 0; }
+    .textlink { color: var(--accent); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .feature {
+      padding: 26px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    .feature p { font-size: 15px; }
+    footer { padding: 30px 0; color: var(--muted); font-size: 13px; }
+
+    @media (max-width: 750px) {
+      .grid { grid-template-columns: 1fr; }
+      .hero { padding: 55px 0; }
+      h1 { letter-spacing: -2px; }
+      .navlinks { gap: 12px; font-size: 13px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="logo" href="index.html">Abiram<span>.</span></a>
+      <div class="navlinks">
+        <a href="index.html#projects">All projects</a>
+        <a href="#video">Video</a>
+        <a href="#contributions">My work</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <div class="eyebrow">Game development / Unity / 2026</div>
+      <h1>VicTransport3D.<br><span>My contribution.</span></h1>
+
+      <p class="intro">
+        A university team game featuring emergency calls, navigation and
+        incident-location clues. My work focused on the phone interface,
+        notification audio, compass and dispatch guidance.
+      </p>
+
+      <div class="buttons">
+        <a class="button primary" href="#video">Watch contribution video ↓</a>
+        <a class="button" href="https://github.com/angle6460/COS30031-Vic-Transport-3D">
+          View team repository ↗
+        </a>
+      </div>
+    </div>
+
+    <section id="video">
+      <div class="eyebrow">01 / Contribution video</div>
+      <h2>See my work in action.</h2>
+
+      <div class="video">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/DK0-j8zvX7w"
+          title="Abiram Karimpuzha — VicTransport3D contribution video"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <p>
+        My individual contribution video for the 3D game project.
+        <a class="textlink" href="https://youtu.be/DK0-j8zvX7w">Watch on YouTube ↗</a>
+      </p>
+    </section>
+
+    <section id="contributions">
+      <div class="eyebrow">02 / My contributions</div>
+      <h2>Helping players receive and use information.</h2>
+
+      <div class="grid">
+        <article class="feature">
+          <h3>Emergency phone interface</h3>
+          <p>
+            Developed the phone’s hidden, notification-preview and open states,
+            using animated transitions to present incoming calls.
+          </p>
+          <p>
+            Added notification audio and automatic closing after a reading period.
+          </p>
+        </article>
+
+        <article class="feature">
+          <h3>Navigation compass</h3>
+          <p>
+            Implemented a separate compass overlay linked to the camera’s facing
+            direction.
+          </p>
+          <p>
+            This gives players a directional reference while navigating towards
+            incidents and interpreting location clues.
+          </p>
+        </article>
+
+        <article class="feature">
+          <h3>Dispatch hints and history</h3>
+          <p>
+            Refined incident calls and guidance across three difficulty levels.
+          </p>
+          <p>
+            Added a keyboard-accessible hint history so players could revisit
+            previous dispatch information.
+          </p>
+        </article>
+      </div>
+
+      <p>
+        These features were my contributions within a larger team-developed game.
+        The repository contains the complete team project.
+      </p>
+    </section>
+
+    <section>
+      <div class="buttons">
+        <a class="button" href="victransport-2d.html">Explore my 2D contributions ↗</a>
+        <a class="button" href="index.html#projects">← Back to all projects</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    Abiram Karimpuzha · Project portfolio
+  </footer>
+</body>
+</html>
