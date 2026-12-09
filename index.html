@@ -1,11 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-AU">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Abiram Karimpuzha's project portfolio.">
+  <meta name="description" content="Abiram Karimpuzha’s portfolio of software engineering, AWS, AI, robotics and Unity projects.">
   <title>Abiram Karimpuzha | Portfolio</title>
-
   <style>
     :root {
       color-scheme: dark;
@@ -18,7 +17,11 @@
     }
 
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
 
     body {
       margin: 0;
@@ -28,63 +31,79 @@
     }
 
     a { color: inherit; text-decoration: none; }
-    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
-    .wrap { max-width: 1120px; margin: auto; padding: 0 28px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(1100px, calc(100% - 40px)); margin-inline: auto; }
 
     header {
       position: sticky;
       top: 0;
       z-index: 10;
-      background: #0d1016f5;
+      background: var(--bg);
       border-bottom: 1px solid var(--line);
     }
 
     nav {
-      min-height: 78px;
+      min-height: 72px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 24px;
+      gap: 16px;
     }
 
-    .logo { font-size: 24px; font-weight: 800; letter-spacing: -1px; }
-    .logo span { color: var(--accent); }
-    .navlinks { display: flex; gap: 24px; font-size: 14px; color: var(--muted); }
-    .navlinks a:hover { color: var(--accent); }
+    .logo { font-size: 24px; font-weight: 800; }
+    .logo span, .eyebrow { color: var(--accent); }
 
-    .hero { padding: 100px 0 85px; }
+    .navlinks, .buttons, .tags, .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .navlinks { justify-content: flex-end; font-size: 14px; }
+    .navlinks, .intro, .meta, .card p, .card li, .about p, .contact p, footer {
+      color: var(--muted);
+    }
+
+    .navlinks a:hover, .project-links a:hover { text-decoration: underline; }
+
+    .skip {
+      position: absolute;
+      left: 16px;
+      top: -100px;
+      z-index: 20;
+      padding: 8px 14px;
+      background: var(--accent);
+      color: #15220b;
+    }
+
+    .skip:focus { top: 8px; }
+    .hero { padding: 90px 0 65px; }
 
     .eyebrow {
-      color: var(--accent);
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: 3px;
+      letter-spacing: 2px;
       text-transform: uppercase;
     }
 
     h1 {
-      font-size: clamp(44px, 7vw, 84px);
+      margin: 18px 0 24px;
+      font-size: clamp(42px, 7vw, 78px);
       line-height: 1.08;
-      letter-spacing: -4px;
-      margin: 22px 0 26px;
+      letter-spacing: -.045em;
     }
 
     h1 span { color: var(--muted); }
-    h2 { font-size: 34px; line-height: 1.2; letter-spacing: -1px; margin: 10px 0; }
-    h3 { font-size: 22px; line-height: 1.3; margin: 12px 0; }
-    p { margin: 12px 0; }
-    .intro { max-width: 680px; font-size: 19px; color: var(--muted); }
-
-    .buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-top: 30px;
-    }
+    h2 { margin: 8px 0 18px; font-size: clamp(27px, 4vw, 36px); line-height: 1.2; }
+    h3 { margin: 10px 0; font-size: 22px; line-height: 1.3; }
+    p { margin: 10px 0; }
+    .intro { max-width: 720px; font-size: 19px; }
+    .buttons { margin-top: 24px; }
+    .meta { margin-top: 26px; font-size: 14px; }
 
     .button {
       display: inline-block;
-      padding: 12px 22px;
+      padding: 11px 18px;
       border: 1px solid var(--line);
       border-radius: 8px;
       font-size: 14px;
@@ -92,25 +111,9 @@
     }
 
     .button:hover { border-color: var(--accent); }
-    .primary { background: var(--accent); color: #15220b; border-color: var(--accent); }
-    .meta { margin-top: 32px; color: var(--muted); font-size: 13px; }
-    .meta span { padding: 0 10px; color: var(--accent); }
-
-    section { padding: 64px 0; border-top: 1px solid var(--line); }
-
-    .sectionhead {
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
-      gap: 25px;
-      margin-bottom: 32px;
-    }
-
-    .sectionhead p {
-      max-width: 370px;
-      color: var(--muted);
-      font-size: 14px;
-    }
+    .primary { background: var(--accent); border-color: var(--accent); color: #15220b; }
+    section { padding: 54px 0; border-top: 1px solid var(--line); }
+    .section-intro { color: var(--muted); margin-bottom: 26px; }
 
     .grid {
       display: grid;
@@ -122,170 +125,129 @@
       position: relative;
       display: flex;
       flex-direction: column;
-      overflow: hidden;
-      background: var(--card);
       border: 1px solid var(--line);
       border-radius: 14px;
-      transition: border-color .2s, transform .2s;
+      background: var(--card);
     }
 
-    .card:hover {
-      border-color: var(--accent);
-      transform: translateY(-3px);
-    }
+    .card:hover { border-color: var(--accent); }
+    .card:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
 
-    .card:focus-within {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-    }
-
-    /* Makes the entire card clickable through its title link. */
+    /* Stretch the title link over the card, keeping secondary links usable. */
     .card h3 a::after {
       content: "";
       position: absolute;
       inset: 0;
+      border-radius: inherit;
     }
 
-    /* Keeps repository links independently clickable. */
-    .projectlink {
-      position: relative;
-      z-index: 1;
-      margin-top: 20px;
-      color: var(--accent);
-      font-size: 14px;
-      align-self: flex-start;
+    .art, .project-image {
+      width: 100%;
+      height: 200px;
+      border-radius: 13px 13px 0 0;
+      border-bottom: 1px solid var(--line);
     }
 
     .art {
-      height: 200px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: radial-gradient(ellipse at center, #27364a, #151a23 75%);
-      border-bottom: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      background: radial-gradient(ellipse at center, #27364a, var(--card) 75%);
       color: var(--accent);
-      font: 700 43px/1 monospace;
+      font: 700 40px/1 monospace;
     }
 
-    .art.blue {
-      color: #91c8fa;
-      background: radial-gradient(ellipse at center, #1c3543, #151a23 75%);
-    }
-
-    .art.purple {
-      color: #c5afff;
-      background: radial-gradient(ellipse at center, #332b48, #151a23 75%);
-    }
+    .art.blue { color: #91c8fa; }
+    .art.purple { color: #c5afff; }
+    .art.cloud { color: #ffc680; }
 
     .project-image {
       display: block;
-      width: 100%;
-      height: 200px;
       object-fit: cover;
       object-position: top left;
-      border-bottom: 1px solid var(--line);
     }
 
-    .body {
-      padding: 26px;
+    .card-body {
       display: flex;
-      flex-direction: column;
       flex: 1;
+      flex-direction: column;
+      padding: 24px;
     }
 
     .type {
       color: var(--muted);
       font-size: 11px;
-      letter-spacing: 1.5px;
+      letter-spacing: 1.3px;
       text-transform: uppercase;
     }
 
-    .body p, .body li { color: var(--muted); font-size: 14px; }
-    ul { padding-left: 18px; margin: 12px 0 24px; }
-    li { margin-bottom: 8px; }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-top: auto;
-    }
+    .card p, .card li { font-size: 15px; }
+    .card ul { margin: 10px 0 22px; padding-left: 20px; }
+    .card li + li { margin-top: 6px; }
+    .card .tags { margin-top: auto; }
 
     .tag {
       padding: 4px 10px;
       border-radius: 5px;
       background: #222a36;
-      color: #c8d1e0;
-      font-size: 11px;
+      color: #d6deeb;
+      font-size: 12px;
     }
+
+    .project-links {
+      margin-top: 18px;
+      color: var(--accent);
+      font-size: 14px;
+    }
+
+    .project-links a { position: relative; z-index: 1; }
 
     .about {
       display: grid;
-      grid-template-columns: 1fr 1.3fr;
-      gap: 60px;
+      grid-template-columns: 1fr 1.4fr;
+      gap: 32px;
     }
 
-    .about p { color: var(--muted); }
-    .skills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
-
-    .skills span {
-      padding: 8px 14px;
-      border: 1px solid var(--line);
-      border-radius: 6px;
-      font-size: 14px;
-    }
+    .about .tags { margin-top: 20px; }
 
     .contact {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 25px;
-      padding: 38px;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding: 26px;
       background: var(--card);
       border: 1px solid var(--line);
-      border-radius: 16px;
+      border-radius: 14px;
     }
 
-    .contact p { color: var(--muted); }
-    footer { padding: 30px 0; font-size: 12px; color: var(--muted); }
-    .foot { display: flex; justify-content: space-between; gap: 20px; }
-
-    .skip {
-      position: absolute;
-      top: -80px;
-      z-index: 20;
-      padding: 12px;
-      background: var(--accent);
-      color: #000;
+    footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 22px 0;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
     }
-
-    .skip:focus { top: 0; }
 
     @media (max-width: 700px) {
       .grid, .about { grid-template-columns: 1fr; }
-      .about { gap: 20px; }
-      .hero { padding: 60px 0; }
-      h1 { letter-spacing: -2px; }
-      .navlinks { gap: 14px; }
-      .sectionhead, .contact { flex-direction: column; align-items: flex-start; }
-      section { padding: 45px 0; }
-      .contact { padding: 25px; }
+      .hero { padding: 55px 0 40px; }
+      section { padding: 36px 0; }
+      .art, .project-image { height: 165px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .card { transition: none; }
-      .card:hover { transform: none; }
     }
   </style>
 </head>
-
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header>
     <nav class="wrap" aria-label="Main navigation">
-      <a class="logo" href="#" aria-label="Abiram home">Abiram K<span>.</span></a>
+      <a class="logo" href="index.html" aria-label="Abiram home">Abiram<span>.</span></a>
       <div class="navlinks">
         <a href="#projects">Projects</a>
         <a href="#about">About</a>
@@ -297,147 +259,151 @@
   <main class="wrap" id="main">
     <div class="hero">
       <div class="eyebrow">Abiram Karimpuzha / Portfolio</div>
-      <h1>Coding. Solving.<br><span>Problems.</span></h1>
-
+      <h1>Code. Build.<br><span>Make things work.</span></h1>
       <p class="intro">
-        Hi, my name is Abiram, I am a current Swinburne University student that has completed subjects related to software development,
-        artificial intelligence and robotics through different projects.
+        I’m Abiram, a Software Engineering student at Swinburne University
+        of Technology. My projects span AWS cloud computing, AI, robotics
+        and Unity game development.
       </p>
-
       <div class="buttons">
-        <a class="button primary" href="#projects">Explore my projects ↗</a>
+        <a class="button primary" href="#projects">Explore my projects ↓</a>
         <a class="button" href="https://github.com/Abiram12345">GitHub profile ↗</a>
       </div>
-
-      <p class="meta">Melbourne, Australia <span>·</span> C++ / Python / C#</p>
+      <p class="meta">Melbourne, Australia · C++ / Python / C#</p>
     </div>
 
     <section id="projects">
-      <div class="sectionhead">
-        <div>
-          <div class="eyebrow">01 / Selected work</div>
-          <h2>Projects I have completed.</h2>
-        </div>
-        <p>
-          A selection of university team projects, with a focus on my
-          individual contributions.
-        </p>
-      </div>
+      <div class="eyebrow">Selected work</div>
+      <h2>Projects I have completed.</h2>
+      <p class="section-intro">
+        University projects and the work I contributed to each one.
+      </p>
 
       <div class="grid">
         <article class="card">
-          <div class="art" aria-hidden="true">{ AI }</div>
-          <div class="body">
+          <div class="art cloud" aria-hidden="true">{ AWS }</div>
+          <div class="card-body">
+            <div class="type">Cloud computing · 2024</div>
+            <h3><a href="aws-photo-album.html">AWS Photo Album</a></h3>
+            <p>
+              Deployed a PHP photo album on AWS and extended its infrastructure
+              with load balancing and Auto Scaling.
+            </p>
+            <ul>
+              <li>Configured EC2, S3, RDS and VPC networking.</li>
+              <li>Traced failing load balancer health checks to missing application files.</li>
+              <li>Co-designed a proposed event-driven media processing architecture.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">AWS</span>
+              <span class="tag">Auto Scaling</span>
+              <span class="tag">Lambda</span>
+            </div>
+            <div class="project-links">
+              <a href="aws-photo-album.html">Read the case study ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="art" aria-hidden="true">&lt; / &gt;</div>
+          <div class="card-body">
             <div class="type">Artificial intelligence · 2026</div>
             <h3>
               <a href="https://github.com/Muhamamd-Taki/COS30018-IntelligentSystems-Group6">
                 AI Programming Agent
               </a>
             </h3>
-            <p>
-              A team project exploring code generation, execution and iterative
-              correction through an agent workflow.
-            </p>
+            <p>A team project exploring code generation, execution and retries based on feedback.</p>
             <ul>
-              <li>Worked on the programming workflow and retry handling.</li>
-              <li>Added tests for failures, timeouts and successful retries.</li>
-              <li>Contributed interface integration and comparison tools.</li>
+              <li>Developed and tested the Python programming workflow.</li>
+              <li>Added automated checks for retries, timeouts and failures.</li>
+              <li>Helped integrate the interface and compare three approaches.</li>
             </ul>
             <div class="tags">
               <span class="tag">Python</span>
               <span class="tag">LLM agents</span>
               <span class="tag">Testing</span>
             </div>
-            <a class="projectlink" href="https://github.com/Muhamamd-Taki/COS30018-IntelligentSystems-Group6">
-              View team repository ↗
-            </a>
+            <div class="project-links">
+              <a href="https://github.com/Muhamamd-Taki/COS30018-IntelligentSystems-Group6">
+                View team repository ↗
+              </a>
+            </div>
           </div>
         </article>
 
         <article class="card">
           <div class="art blue" aria-hidden="true">{ ROS2 }</div>
-          <div class="body">
+          <div class="card-body">
             <div class="type">Robotics · 2026</div>
             <h3><a href="ros2.html">ROS2 Robot Integration</a></h3>
-            <p>
-              A collaborative engineering project involving robot movement,
-              integration and testing on a physical Segway platform.
-            </p>
+            <p>A team project developing control and navigation for a Segway robot.</p>
             <ul>
-              <li>Prepared Python bindings and configured TF and RViz.</li>
+              <li>Worked on Python bindings and configured coordinate frames and RViz displays.</li>
               <li>Designed obstacles for the shared testing layout.</li>
-              <li>Documented testing and supported client handover.</li>
+              <li>Documented test results and supported the client handover.</li>
             </ul>
             <div class="tags">
               <span class="tag">ROS2</span>
               <span class="tag">Python</span>
-              <span class="tag">Robotics</span>
+              <span class="tag">RViz</span>
             </div>
-            <a class="projectlink" href="ros2.html">Project details ↗</a>
-            <a class="projectlink" href="https://github.com/EAT40005-P34/ros2_movement_test">
-              View team repository ↗
-            </a>
+            <div class="project-links">
+              <a href="ros2.html">Project details ↗</a>
+              <a href="https://github.com/EAT40005-P34/ros2_movement_test">View team repository ↗</a>
+            </div>
           </div>
         </article>
 
         <article class="card">
-          <div class="art purple" aria-hidden="true">[ Gaming ]</div>
-          <div class="body">
+          <div class="art purple" aria-hidden="true">[ N ↗ ]</div>
+          <div class="card-body">
             <div class="type">Game development · 2026 · 3D</div>
-            <h3><a href="victransport-3d.html">VicTransport3D</a></h3>
-            <p>
-              A Unity team game featuring emergency calls, navigation and
-              increasingly challenging incident instructions.
-            </p>
+            <h3><a href="victransport-3d.html">Victoria Emergency Response 3D</a></h3>
+            <p>A Unity game where players interpret dispatch calls and map clues to find emergencies.</p>
             <ul>
-              <li>Built the emergency phone interface and notification audio.</li>
-              <li>Implemented a camera-linked compass and hint history.</li>
-              <li>Refined call instructions across three difficulty levels.</li>
+              <li>Built the sliding emergency phone interface and ringtone.</li>
+              <li>Implemented the compass overlay and keyboard shortcut for dispatch history.</li>
+              <li>Refined call wording, directions and hint timing across three levels.</li>
             </ul>
             <div class="tags">
               <span class="tag">Unity</span>
               <span class="tag">C#</span>
               <span class="tag">UI</span>
             </div>
-            <a class="projectlink" href="victransport-3d.html">
-              Project details and contribution video ↗
-            </a>
-            <a class="projectlink" href="https://github.com/angle6460/COS30031-Vic-Transport-3D">
-              View team repository ↗
-            </a>
+            <div class="project-links">
+              <a href="victransport-3d.html">Project details and contribution video ↗</a>
+              <a href="https://github.com/angle6460/COS30031-Vic-Transport-3D">View team repository ↗</a>
+            </div>
           </div>
         </article>
 
         <article class="card">
-          <!-- Upload this image beside index.html, or retain your existing embedded image src. -->
           <img
             class="project-image"
             src="victransport-2d.webp"
-            alt="VicTransport 2D showing a dispatch call near Camberwell Police Station"
+            alt="Victoria Emergency Response 2D showing a dispatch call near Camberwell Police Station."
             loading="lazy"
           >
-
-          <div class="body">
+          <div class="card-body">
             <div class="type">Game development · 2026 · 2D</div>
-            <h3><a href="victransport-2d.html">VicTransport 2D</a></h3>
-            <p>
-              An emergency-location clue system for a team game, using incident
-              calls, landmarks and environmental information.
-            </p>
+            <h3><a href="victransport-2d.html">Victoria Emergency Response 2D</a></h3>
+            <p>A top-down prototype where players use emergency calls and real Vicmap landmarks to locate incidents.</p>
             <ul>
-              <li>Generated calls from nearby landmarks and scenario details.</li>
-              <li>Updated hint cycles, wording and level-based delays.</li>
-              <li>Added environmental and directional follow-up clues.</li>
+              <li>Generated incident calls from nearby landmarks and scenario information.</li>
+              <li>Varied caller wording, hint cycles and timing across levels.</li>
+              <li>Added environmental clues and landmark-relative directions.</li>
             </ul>
             <div class="tags">
               <span class="tag">Unity</span>
               <span class="tag">C#</span>
               <span class="tag">Gameplay</span>
             </div>
-            <a class="projectlink" href="victransport-2d.html">Project details ↗</a>
-            <a class="projectlink" href="https://github.com/angle6460/COS30031-Vic-Transport">
-              View team repository ↗
-            </a>
+            <div class="project-links">
+              <a href="victransport-2d.html">Project details ↗</a>
+              <a href="https://github.com/angle6460/COS30031-Vic-Transport">View team repository ↗</a>
+            </div>
           </div>
         </article>
       </div>
@@ -445,27 +411,25 @@
 
     <section class="about" id="about">
       <div>
-        <div class="eyebrow">02 / About me</div>
-        <h2>Curious about how<br>things come together.</h2>
+        <div class="eyebrow">About me</div>
+        <h2>Software engineering</h2>
       </div>
       <div>
         <p>
-          I have gained experience in university across a multitude of software, AI, game development and engineering projects.
-          I enjoy solving problems, debugging systems and collaborating
-          with a team to turn ideas into working applications.
+          I study Software Engineering at Swinburne University of Technology.
+          My coursework includes cloud architecture, software testing,
+          databases and intelligent systems. I enjoy debugging and working
+          with teammates to turn ideas into working applications.
         </p>
-        <p>
-          My coursework spans object oriented programming, software architecture,
-          databases, cloud computing, cybersecurity and software testing.
-        </p>
-        <div class="skills" aria-label="Technical skills">
-          <span>C++</span>
-          <span>Python</span>
-          <span>C#</span>
-          <span>Unity</span>
-          <span>ROS2</span>
-          <span>Git &amp; GitHub</span>
-          <span>Automated testing</span>
+        <div class="tags" aria-label="Technical skills">
+          <span class="tag">C++</span>
+          <span class="tag">Python</span>
+          <span class="tag">C#</span>
+          <span class="tag">AWS</span>
+          <span class="tag">Unity</span>
+          <span class="tag">ROS2</span>
+          <span class="tag">Git &amp; GitHub</span>
+          <span class="tag">Automated testing</span>
         </div>
       </div>
     </section>
@@ -473,9 +437,8 @@
     <section id="contact">
       <div class="contact">
         <div>
-          <div class="eyebrow">03 / Get in touch</div>
-          <h2>Let’s connect.</h2>
-          <p>For opportunities, project discussions or a conversation about my work.</p>
+          <h2>Get in touch</h2>
+          <p>Open to software engineering opportunities and project discussions.</p>
         </div>
         <a class="button primary" href="mailto:abiramk355@gmail.com">Email me ↗</a>
       </div>
@@ -483,10 +446,8 @@
   </main>
 
   <footer class="wrap">
-    <div class="foot">
-      <span>© 2026 Abiram Karimpuzha</span>
-      <a href="https://github.com/Abiram12345">GitHub ↗</a>
-    </div>
+    <span>© 2026 Abiram Karimpuzha</span>
+    <a href="https://github.com/Abiram12345">GitHub ↗</a>
   </footer>
 </body>
 </html>
