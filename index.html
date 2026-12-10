@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Abiram Karimpuzha’s portfolio of software engineering, AWS, AI, robotics and Unity projects.">
   <title>Abiram Karimpuzha | Portfolio</title>
+
   <style>
     :root {
       color-scheme: dark;
@@ -16,7 +17,9 @@
       --accent: #b4f580;
     }
 
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     html {
       scroll-behavior: smooth;
@@ -30,9 +33,20 @@
       font: 16px/1.65 system-ui, -apple-system, sans-serif;
     }
 
-    a { color: inherit; text-decoration: none; }
-    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-    .wrap { width: min(1100px, calc(100% - 40px)); margin-inline: auto; }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    .wrap {
+      width: min(1100px, calc(100% - 40px));
+      margin-inline: auto;
+    }
 
     header {
       position: sticky;
@@ -50,21 +64,45 @@
       gap: 16px;
     }
 
-    .logo { font-size: 24px; font-weight: 800; }
-    .logo span, .eyebrow { color: var(--accent); }
+    .logo {
+      font-size: 24px;
+      font-weight: 800;
+    }
 
-    .navlinks, .buttons, .tags, .project-links {
+    .logo span,
+    .eyebrow {
+      color: var(--accent);
+    }
+
+    .navlinks,
+    .buttons,
+    .tags,
+    .project-links {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
     }
 
-    .navlinks { justify-content: flex-end; font-size: 14px; }
-    .navlinks, .intro, .meta, .card p, .card li, .about p, .contact p, footer {
+    .navlinks {
+      justify-content: flex-end;
+      font-size: 14px;
+    }
+
+    .navlinks,
+    .intro,
+    .meta,
+    .card p,
+    .card li,
+    .about p,
+    .contact p,
+    footer {
       color: var(--muted);
     }
 
-    .navlinks a:hover, .project-links a:hover { text-decoration: underline; }
+    .navlinks a:hover,
+    .project-links a:hover {
+      text-decoration: underline;
+    }
 
     .skip {
       position: absolute;
@@ -76,8 +114,13 @@
       color: #15220b;
     }
 
-    .skip:focus { top: 8px; }
-    .hero { padding: 90px 0 65px; }
+    .skip:focus {
+      top: 8px;
+    }
+
+    .hero {
+      padding: 90px 0 65px;
+    }
 
     .eyebrow {
       font-size: 12px;
@@ -93,13 +136,39 @@
       letter-spacing: -.045em;
     }
 
-    h1 span { color: var(--muted); }
-    h2 { margin: 8px 0 18px; font-size: clamp(27px, 4vw, 36px); line-height: 1.2; }
-    h3 { margin: 10px 0; font-size: 22px; line-height: 1.3; }
-    p { margin: 10px 0; }
-    .intro { max-width: 720px; font-size: 19px; }
-    .buttons { margin-top: 24px; }
-    .meta { margin-top: 26px; font-size: 14px; }
+    h1 span {
+      color: var(--muted);
+    }
+
+    h2 {
+      margin: 8px 0 18px;
+      font-size: clamp(27px, 4vw, 36px);
+      line-height: 1.2;
+    }
+
+    h3 {
+      margin: 10px 0;
+      font-size: 22px;
+      line-height: 1.3;
+    }
+
+    p {
+      margin: 10px 0;
+    }
+
+    .intro {
+      max-width: 720px;
+      font-size: 19px;
+    }
+
+    .buttons {
+      margin-top: 24px;
+    }
+
+    .meta {
+      margin-top: 26px;
+      font-size: 14px;
+    }
 
     .button {
       display: inline-block;
@@ -110,10 +179,25 @@
       font-weight: 650;
     }
 
-    .button:hover { border-color: var(--accent); }
-    .primary { background: var(--accent); border-color: var(--accent); color: #15220b; }
-    section { padding: 54px 0; border-top: 1px solid var(--line); }
-    .section-intro { color: var(--muted); margin-bottom: 26px; }
+    .button:hover {
+      border-color: var(--accent);
+    }
+
+    .primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #15220b;
+    }
+
+    section {
+      padding: 54px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-intro {
+      color: var(--muted);
+      margin-bottom: 26px;
+    }
 
     .grid {
       display: grid;
@@ -130,10 +214,16 @@
       background: var(--card);
     }
 
-    .card:hover { border-color: var(--accent); }
-    .card:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .card:hover {
+      border-color: var(--accent);
+    }
 
-    /* Stretch the title link over the card, keeping secondary links usable. */
+    .card:focus-within {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    /* Make the card clickable while keeping secondary links usable. */
     .card h3 a::after {
       content: "";
       position: absolute;
@@ -141,7 +231,8 @@
       border-radius: inherit;
     }
 
-    .art, .project-image {
+    .art,
+    .project-image {
       width: 100%;
       height: 200px;
       border-radius: 13px 13px 0 0;
@@ -151,14 +242,26 @@
     .art {
       display: grid;
       place-items: center;
-      background: radial-gradient(ellipse at center, #27364a, var(--card) 75%);
+      background: radial-gradient(
+        ellipse at center,
+        #27364a,
+        var(--card) 75%
+      );
       color: var(--accent);
       font: 700 40px/1 monospace;
     }
 
-    .art.blue { color: #91c8fa; }
-    .art.purple { color: #c5afff; }
-    .art.cloud { color: #ffc680; }
+    .art.blue {
+      color: #91c8fa;
+    }
+
+    .art.purple {
+      color: #c5afff;
+    }
+
+    .art.cloud {
+      color: #ffc680;
+    }
 
     .project-image {
       display: block;
@@ -180,10 +283,23 @@
       text-transform: uppercase;
     }
 
-    .card p, .card li { font-size: 15px; }
-    .card ul { margin: 10px 0 22px; padding-left: 20px; }
-    .card li + li { margin-top: 6px; }
-    .card .tags { margin-top: auto; }
+    .card p,
+    .card li {
+      font-size: 15px;
+    }
+
+    .card ul {
+      margin: 10px 0 22px;
+      padding-left: 20px;
+    }
+
+    .card li + li {
+      margin-top: 6px;
+    }
+
+    .card .tags {
+      margin-top: auto;
+    }
 
     .tag {
       padding: 4px 10px;
@@ -199,7 +315,10 @@
       font-size: 14px;
     }
 
-    .project-links a { position: relative; z-index: 1; }
+    .project-links a {
+      position: relative;
+      z-index: 1;
+    }
 
     .about {
       display: grid;
@@ -207,7 +326,9 @@
       gap: 32px;
     }
 
-    .about .tags { margin-top: 20px; }
+    .about .tags {
+      margin-top: 20px;
+    }
 
     .contact {
       display: flex;
@@ -231,23 +352,42 @@
     }
 
     @media (max-width: 700px) {
-      .grid, .about { grid-template-columns: 1fr; }
-      .hero { padding: 55px 0 40px; }
-      section { padding: 36px 0; }
-      .art, .project-image { height: 165px; }
+      .grid,
+      .about {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 55px 0 40px;
+      }
+
+      section {
+        padding: 36px 0;
+      }
+
+      .art,
+      .project-image {
+        height: 165px;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
+      html {
+        scroll-behavior: auto;
+      }
     }
   </style>
 </head>
+
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header>
     <nav class="wrap" aria-label="Main navigation">
-      <a class="logo" href="index.html" aria-label="Abiram home">Abiram K<span>.</span></a>
+      <a class="logo" href="index.html" aria-label="Abiram home">
+        Abiram K<span>.</span>
+      </a>
+
       <div class="navlinks">
         <a href="#projects">Projects</a>
         <a href="#about">About</a>
@@ -259,22 +399,32 @@
   <main class="wrap" id="main">
     <div class="hero">
       <div class="eyebrow">Abiram Karimpuzha / Portfolio</div>
+
       <h1>Code. Solve.<br><span>Problems.</span></h1>
+
       <p class="intro">
         I’m Abiram, a Software Engineering student at Swinburne University
         of Technology. My projects span AWS cloud computing, AI, robotics
         and Unity game development.
       </p>
+
       <div class="buttons">
-        <a class="button primary" href="#projects">Explore my projects ↓</a>
-        <a class="button" href="https://github.com/Abiram12345">GitHub profile ↗</a>
+        <a class="button primary" href="#projects">
+          Explore my projects ↓
+        </a>
+
+        <a class="button" href="https://github.com/Abiram12345">
+          GitHub profile ↗
+        </a>
       </div>
+
       <p class="meta">Melbourne, Australia · C++ / Python / C#</p>
     </div>
 
     <section id="projects">
       <div class="eyebrow">Selected work</div>
       <h2>Projects I have completed.</h2>
+
       <p class="section-intro">
         University projects and the work I contributed to each one.
       </p>
@@ -282,23 +432,31 @@
       <div class="grid">
         <article class="card">
           <div class="art cloud" aria-hidden="true">{ AWS }</div>
+
           <div class="card-body">
             <div class="type">Cloud computing · 2024</div>
-            <h3><a href="aws-photo-album.html">AWS Photo Album</a></h3>
+
+            <h3>
+              <a href="aws-photo-album.html">AWS Photo Album</a>
+            </h3>
+
             <p>
               Deployed a PHP photo album on AWS and extended its infrastructure
               with load balancing and Auto Scaling.
             </p>
+
             <ul>
               <li>Configured EC2, S3, RDS and VPC networking.</li>
               <li>Traced failing load balancer health checks to missing application files.</li>
               <li>Co-designed a proposed event-driven media processing architecture.</li>
             </ul>
+
             <div class="tags">
               <span class="tag">AWS</span>
               <span class="tag">Auto Scaling</span>
               <span class="tag">Lambda</span>
             </div>
+
             <div class="project-links">
               <a href="aws-photo-album.html">Read the case study ↗</a>
             </div>
@@ -307,24 +465,33 @@
 
         <article class="card">
           <div class="art" aria-hidden="true">&lt; / &gt;</div>
+
           <div class="card-body">
             <div class="type">Artificial intelligence · 2026</div>
+
             <h3>
               <a href="https://github.com/Muhamamd-Taki/COS30018-IntelligentSystems-Group6">
                 AI Programming Agent
               </a>
             </h3>
-            <p>A team project exploring code generation, execution and retries based on feedback.</p>
+
+            <p>
+              A team project exploring code generation, execution and retries
+              based on feedback.
+            </p>
+
             <ul>
               <li>Developed and tested the Python programming workflow.</li>
               <li>Added automated checks for retries, timeouts and failures.</li>
               <li>Helped integrate the interface and compare three approaches.</li>
             </ul>
+
             <div class="tags">
               <span class="tag">Python</span>
               <span class="tag">LLM agents</span>
               <span class="tag">Testing</span>
             </div>
+
             <div class="project-links">
               <a href="https://github.com/Muhamamd-Taki/COS30018-IntelligentSystems-Group6">
                 View team repository ↗
@@ -335,46 +502,77 @@
 
         <article class="card">
           <div class="art blue" aria-hidden="true">{ ROS2 }</div>
+
           <div class="card-body">
             <div class="type">Robotics · 2026</div>
-            <h3><a href="ros2.html">ROS2 Robot Integration</a></h3>
-            <p>A team project developing control and navigation for a Segway robot.</p>
+
+            <h3>
+              <a href="ros2.html">ROS2 Robot Integration</a>
+            </h3>
+
+            <p>
+              A team project developing control and navigation for a Segway robot.
+            </p>
+
             <ul>
               <li>Worked on Python bindings and configured coordinate frames and RViz displays.</li>
               <li>Designed obstacles for the shared testing layout.</li>
               <li>Documented test results and supported the client handover.</li>
             </ul>
+
             <div class="tags">
               <span class="tag">ROS2</span>
               <span class="tag">Python</span>
               <span class="tag">RViz</span>
             </div>
+
             <div class="project-links">
               <a href="ros2.html">Project details ↗</a>
-              <a href="https://github.com/EAT40005-P34/ros2_movement_test">View team repository ↗</a>
+
+              <a href="https://github.com/EAT40005-P34/ros2_movement_test">
+                View team repository ↗
+              </a>
             </div>
           </div>
         </article>
 
         <article class="card">
           <div class="art purple" aria-hidden="true">[ N ↗ ]</div>
+
           <div class="card-body">
             <div class="type">Game development · 2026 · 3D</div>
-            <h3><a href="victransport-3d.html">Victoria Emergency Response 3D</a></h3>
-            <p>A Unity game where players interpret dispatch calls and map clues to find emergencies.</p>
+
+            <h3>
+              <a href="victransport-3d.html">
+                Victoria Emergency Response 3D
+              </a>
+            </h3>
+
+            <p>
+              A Unity game where players interpret dispatch calls and map clues
+              to find emergencies.
+            </p>
+
             <ul>
               <li>Built the sliding emergency phone interface and ringtone.</li>
               <li>Implemented the compass overlay and keyboard shortcut for dispatch history.</li>
               <li>Refined call wording, directions and hint timing across three levels.</li>
             </ul>
+
             <div class="tags">
               <span class="tag">Unity</span>
               <span class="tag">C#</span>
               <span class="tag">UI</span>
             </div>
+
             <div class="project-links">
-              <a href="victransport-3d.html">Project details and contribution video ↗</a>
-              <a href="https://github.com/angle6460/COS30031-Vic-Transport-3D">View team repository ↗</a>
+              <a href="victransport-3d.html">
+                Project details and contribution video ↗
+              </a>
+
+              <a href="https://github.com/angle6460/COS30031-Vic-Transport-3D">
+                View team repository ↗
+              </a>
             </div>
           </div>
         </article>
@@ -386,23 +584,39 @@
             alt="Victoria Emergency Response 2D showing a dispatch call near Camberwell Police Station."
             loading="lazy"
           >
+
           <div class="card-body">
             <div class="type">Game development · 2026 · 2D</div>
-            <h3><a href="victransport-2d.html">Victoria Emergency Response 2D</a></h3>
-            <p>A top-down prototype where players use emergency calls and real Vicmap landmarks to locate incidents.</p>
+
+            <h3>
+              <a href="victransport-2d.html">
+                Victoria Emergency Response 2D
+              </a>
+            </h3>
+
+            <p>
+              A top-down prototype where players use emergency calls and real
+              Vicmap landmarks to locate incidents.
+            </p>
+
             <ul>
               <li>Generated incident calls from nearby landmarks and scenario information.</li>
               <li>Varied caller wording, hint cycles and timing across levels.</li>
               <li>Added environmental clues and landmark-relative directions.</li>
             </ul>
+
             <div class="tags">
               <span class="tag">Unity</span>
               <span class="tag">C#</span>
               <span class="tag">Gameplay</span>
             </div>
+
             <div class="project-links">
               <a href="victransport-2d.html">Project details ↗</a>
-              <a href="https://github.com/angle6460/COS30031-Vic-Transport">View team repository ↗</a>
+
+              <a href="https://github.com/angle6460/COS30031-Vic-Transport">
+                View team repository ↗
+              </a>
             </div>
           </div>
         </article>
@@ -414,6 +628,7 @@
         <div class="eyebrow">About me</div>
         <h2>Software engineering</h2>
       </div>
+
       <div>
         <p>
           I study Software Engineering at Swinburne University of Technology.
@@ -421,6 +636,7 @@
           databases and intelligent systems. I enjoy debugging and working
           with teammates to turn ideas into working applications.
         </p>
+
         <div class="tags" aria-label="Technical skills">
           <span class="tag">C++</span>
           <span class="tag">Python</span>
@@ -440,7 +656,23 @@
           <h2>Get in touch</h2>
           <p>Open to software engineering opportunities and project discussions.</p>
         </div>
-        <a class="button primary" href="mailto:abiramk355@gmail.com">Email me ↗</a>
+
+        <div class="buttons" aria-label="Contact options">
+          <a class="button primary" href="mailto:abiramk355@gmail.com">
+            Email me ↗
+          </a>
+
+          <a class="button" href="tel:+61482011758">
+            0482 011 758
+          </a>
+
+          <a
+            class="button"
+            href="https://www.linkedin.com/in/abiram-karimpuzha-b83644257/"
+          >
+            LinkedIn ↗
+          </a>
+        </div>
       </div>
     </section>
   </main>
